@@ -1,0 +1,25 @@
+const skills = [
+  "Python",
+  "FastAPI",
+  "Flask",
+  "Celery",
+  "Redis",
+  "RabbitMQ",
+  "LLM",
+  "Generative AI",
+  "JavaScript",
+  "React.js",
+  "Node.js",
+  "Tailwind CSS",
+  "MongoDB",
+  "Express.js",
+  "Git",
+  "AWS",
+  "REST APIs",
+  "Docker",
+  "GraphQL",
+  "Next.js",
+  "MySQL",
+];
+
+export default skills;
