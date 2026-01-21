@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
+import navItems from "../data/navItems";
 const useActiveSection = () => {
   const [activeSection, setActiveSection] = useState("home");
 
