@@ -23,7 +23,7 @@ const workExperience = [
   {
     role: "Full-Stack Developer",
     company: "Swiss Laces",
-    period: "August 2024 - January 2025",
+    period: "August 2024 - July 2025",
     description: [
       "Designed and developed a full-stack web platform for product authentication and counterfeit prevention",
       "Built feature-rich Admin Dashboard with product management, usage monitoring, and label generation",

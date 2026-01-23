@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Download } from "lucide-react";
 import socialLinks from "../data/socialLinks";
+import getTotalExperience from "../utils/experince_calculation"
 
 // const Hero = () => {
 //   const handleDownloadResume = () => {
@@ -94,8 +95,11 @@ const Hero = () => {
             Abhishek Kumar
           </span>
         </h1>
-        <p className="text-xl md:text-2xl text-gray-300 mb-4">
+        <p className="text-xl md:text-2xl text-gray-300 mb-2">
           Automation Engineer | Full-Stack Developer | Python Expert
+        </p>
+        <p className="text-lg text-purple-400 font-semibold mb-4">
+          {getTotalExperience()}+ years of professional experience
         </p>
         <p className="text-lg text-gray-400 mb-8 flex items-center justify-center gap-2">
           <span>📍 Noida, Uttar Pradesh, India</span>
